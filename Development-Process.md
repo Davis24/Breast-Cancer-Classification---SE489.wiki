@@ -1,6 +1,6 @@
 # Development Process
 
-The application is developed using modified Feature model. Developers cannot commit to **master** branch.  All features are developed in feature branches. A feature can then be merged into master using Pull/merge request.
+The application is developed using modified Feature model. Developers cannot commit to **main** branch.  All features are developed in feature branches. A feature can then be merged into master using Pull/merge request.
 
 All branches must be named using the following conventions :
  - `feature/issue-{number}` : use for application new features 
@@ -11,7 +11,7 @@ All branches must be named using the following conventions :
  - bugfix/issue-15469
 
  Developers should follow the following steps :
-  - Updated the `master` : `git pull origin master`
+  - Updated the `master` : `git pull origin main`
   - Create feature branch : `git chekout -b feature/issue-15469`
   - Develop the specified requirements
   - Commit and Push the code
