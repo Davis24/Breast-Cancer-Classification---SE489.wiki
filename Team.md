@@ -10,7 +10,7 @@
 
 ## Responsibilities
 
-### Delivery Manager
+### Megan Davis
 
 - [ ] Owns end-to-end delivery of the project
 - [ ] Owns project delivery plan
