@@ -5,18 +5,18 @@ The application is developed using modified Feature model. Developers cannot com
 All branches must be named using the following conventions :
  - `feature/issue-{number}` : use for application new features 
  - `bugfix/issue-{number}` : use for fixing application bugs / issues 
+ - `research-{description}`: use for research attempts
 
  examples :
  - feature/issue-15469
  - bugfix/issue-15469
 
- Developers should follow the following steps :
-  - Updated the `master` : `git pull origin main`
-  - Create feature branch : `git chekout -b feature/issue-15469`
-  - Develop the specified requirements
-  - Commit and Push the code
+ Developers should adhere to the following steps:
+  - Update the `main` branch: `git pull origin main`
+  - Create feature branch : `git checkout -b feature/issue-15469`
+  - Commit and Push the code frequently
   - Raise a Pull request when the code meets **[Checklist](Pull-Request-Template#pull-request-template)**
-  - Ask one of the peers for the review
+  - Wait for the pull request to be reviewed
   - Address the required review comments
   - After the review squash-merge the PR
 
