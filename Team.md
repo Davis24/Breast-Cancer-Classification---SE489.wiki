@@ -1,10 +1,10 @@
-# [Breast Cancer Classification] Team Structure
+# Breast Cancer Classification Team Structure
 
 Please specify following team details:
 
-**Total Team Size**: [3]
+**Total Team Size**: 3
 
-| Role               | Name   | Email   |
+| Role               | Name   | Github Username |
 | ------------------ | ------ | ------- |
 | Delivery Manager   | [Name] | [Email] |
 | Software Architect | [Name] | [Email] |
