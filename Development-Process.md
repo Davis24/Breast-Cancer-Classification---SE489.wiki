@@ -1,6 +1,6 @@
 # Development Process
 
-The application is developed using modified Feature model. Developers cannot commit to **main** branch.  All features are developed in feature branches. A feature can then be merged into master using Pull/merge request.
+The application is developed using modified Feature model. Developers cannot commit to **main** branch.  All features are developed in feature branches. A feature can then be merged into main using Pull/merge request.
 
 All branches must be named using the following conventions :
  - `feature/issue-{number}` : use for application new features 
