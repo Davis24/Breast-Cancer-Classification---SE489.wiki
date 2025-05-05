@@ -1,7 +1,5 @@
 # Breast Cancer Classification Team Structure
 
-Please specify following team details:
-
 **Total Team Size**: 3
 
 | Role               | Name   | Github Username |
