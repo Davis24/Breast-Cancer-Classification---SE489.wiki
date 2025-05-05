@@ -4,13 +4,9 @@
 
 | Role               | Name   | Github Username |
 | ------------------ | ------ | ------- |
-| Delivery Manager   | [Name] | [Email] |
-| Software Architect | [Name] | [Email] |
-| Product Owner      | [Name] | [Email] |
-| Scrum Master       | [Name] | [Email] |
-| Developer          | [Name] | [Email] |
-| Developer          | [Name] | [Email] |
-| Tester             | [Name] | [Email] |
+| Team Member   | Megan Davis | davis24 |
+| Team Member | [Name] | [Email] |
+| Team Member      | [Name] | [Email] |
 
 ## Responsibilities
 
