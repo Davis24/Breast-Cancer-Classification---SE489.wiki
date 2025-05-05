@@ -15,7 +15,7 @@ All branches must be named using the following conventions :
   - Update the `main` branch: `git pull origin main`
   - Create feature branch : `git checkout -b feature/issue-15469`
   - Commit and Push the code frequently
-  - Raise a Pull request when the code meets **[Checklist](Pull-Request-Template#pull-request-template)**
+  - Create a Pull request that utilizes the **[Pull Request Template](Pull-Request-Template#pull-request-template)**
   - Wait for the pull request to be reviewed
   - Address the required review comments
   - After the review squash-merge the PR
