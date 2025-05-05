@@ -12,12 +12,8 @@
 
 ### Megan Davis
 
-- [ ] Owns end-to-end delivery of the project
-- [ ] Owns project delivery plan
+- [ ] Owns setting up the Github, Github Wiki, and all project rules.
+- [ ] Contributed to overall documentation.
+- [ ] Coded the KNN Classifier.
 
-### Software Architect
 
-- [ ] Owns technical quality of the delivery
-- [ ] Maintains software architecture
-- [ ] New developer onboarding
-- [ ] Sets code review process
