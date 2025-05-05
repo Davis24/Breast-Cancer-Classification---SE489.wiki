@@ -15,7 +15,7 @@ All branches must be named using the following conventions :
   - create feature branch : `git chekout -b feature/issue-15469`
   - Develop the specified requirements
   - commit and Push the code
-  - Raise a Pull request when the code meets **[Checklist]((#Pull-Request-Template#pull-request-template))**
+  - Raise a Pull request when the code meets **[Checklist](Pull-Request-Template#pull-request-template)**
   - Ask one of the pears for the review
   - Address the required review comments
   - After the review squash-merge the PR
