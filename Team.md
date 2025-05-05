@@ -12,7 +12,7 @@
 
 ### Megan Davis
 
-- [ ] Owns setting up the Github, Github Wiki, and all project rules.
+- [ ] Set up the Github, Github Wiki, and all project rules.
 - [ ] Contributed to overall documentation.
 - [ ] Coded the KNN Classifier.
 
