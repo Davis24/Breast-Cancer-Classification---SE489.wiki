@@ -1,6 +1,4 @@
-# [Project] Software Architecture
-
-We plan to build the application using [Architecture] style. 
+# Breast Cancer Classification
 
 ## Architecture Diagram
 
