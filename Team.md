@@ -5,7 +5,7 @@
 | Role               | Name   | Github Username |
 | ------------------ | ------ | ------- |
 | Team Member   | Megan Davis | davis24 |
-| Team Member | [Name] | [Email] |
+| Team Member | [Nikki Frank] | [nfrank6] |
 | Team Member      | [Name] | [Email] |
 
 ## Responsibilities
