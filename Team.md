@@ -12,8 +12,22 @@
 
 ### Megan Davis
 
-- [ ] Set up the Github, Github Wiki, and all project rules.
-- [ ] Contributed to overall documentation.
-- [ ] Coded the KNN Classifier.
+      - Setup the github project, github wiki, and standards for using github. 
+      - Work on project documentaton
+      - Create the KNN Classification for testing purposes.
+      - Organize code into callable functions 
+      - Review and approved pull requests
 
+### Nikki Frank
 
+      - Create a logistic regression model in order to verify it's performance on our dataset
+      - Work on project documentation
+      - Establish our preliminary dvc pipeline
+      - Review and approved pull requests
+
+### Abe Berkley-Vigil
+
+      - Meet with the professor many times to ensure our group is on the right path
+      - Explore the possibility of using an SVM model for our dataset
+      - Work on project documentation
+      - Review and approved pull requests
