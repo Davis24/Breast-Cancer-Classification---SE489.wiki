@@ -26,7 +26,6 @@
       - Review and approved pull requests
 
 ### Abe Berkley-Vigil
-
       - Meet with the professor many times to ensure our group is on the right path
       - Explore the possibility of using an SVM model for our dataset
       - Work on project documentation
