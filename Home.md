@@ -4,7 +4,7 @@ Radiologists study for years to be able to accurately identify whether cancer is
 
 ## What are the goals of the Breast Cancer Classification Project?
 
-Build a successful supervised binary classification model for detecting breast cancer. This will allow doctors to have a “second set of eyes” when identifying patients with breast cancer. 
+Build a successful supervised binary classification model for detecting breast cancer. This will allow doctors to have an additional “second set of eyes” when identifying patients with breast cancer. 
 
 
 
