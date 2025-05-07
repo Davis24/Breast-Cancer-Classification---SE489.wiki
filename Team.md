@@ -5,8 +5,8 @@
 | Role               | Name   | Github Username |
 | ------------------ | ------ | ------- |
 | Team Member   | Megan Davis | davis24 |
-| Team Member | [Nikki Frank] | [nfrank6] |
-| Team Member      | [Name] | [Email] |
+| Team Member | [Nikki Frank] | [nfrank6-depaul] |
+| Team Member      | [Abe Berkley-Vigil] | [abe-berkley-vigil] |
 
 ## Responsibilities
 
